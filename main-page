@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="main.css">
+</head>
+<body class="body-main">
+<h1 class="header">My Website</h1>
+<h3 class="main-thing" style="color: white; text-align:center;">My Pages:</h3>
+<table class="pages-table">
+  <tbody>
+    <tr>
+      <td><a class="pages" href="Best Movies">My Movie Rankings</a></td>
+    </tr>
+    <tr>
+      <td><a class="pages" href="athletes">I Love Obscure Athletes</a></td>
+    </tr>
+    <tr>
+        <td><a class="pages" href="BP reviews">Bullpen Reviews</a></td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="main.css">
+<nav class="nav-main">
+    <a href="main-page">Main Page</a>
+    <a href="athletes">I Love Obscure Athletes</a>
+    <a href="BP reviews>">Bullpen Reviews</a>
+</nav>
+</head>
+<body class="body-movies">
+    <h1 class="header">The 3 Best Movies of All Time</h1>
+    <p class="caption">Factually correct and you can't say otherwise.</p>
+    <ol class="movie-list">
+        <h2><li>Monster's Inc.</li></h2>
+        <img class="margin-top"src="https://i.ebayimg.com/00/s/MTMzNFg4OTE=/z/qfgAAOSwEJ9gQwur/$_57.JPG?set_id=8800005007" height="400px">
+       <h2><li>The Empire Strikes Back</li></h2>
+       <img class="margin-top" src="https://m.media-amazon.com/images/M/MV5BMTkxNGFlNDktZmJkNC00MDdhLTg0MTEtZjZiYWI3MGE5NWIwXkEyXkFqcGc@._V1_.jpg" height="400px">
+       <h2><li>Cars</li></h2>   
+       <img class="margin-top" src="https://lumiere-a.akamaihd.net/v1/images/p_cars_19643_4405006d.jpeg"height="400px">   
+    </ol>
+</body>
+</html>

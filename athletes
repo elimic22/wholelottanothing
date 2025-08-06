@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="main.css">
+<nav class="nav-main">
+   <a href="main-page">Main Page</a>
+   <a href="Best Movies">My Movie Rankings</a>
+   <a href="BP reviews">Bullpen Reviews</a>
+</nav>
+</head>
+<body class="athlete-body">
+<h1 class="header">My Favorite Obscure Athletes</h1>
+<ul class="athlete-list">
+    <li><h2>Jake Lamb</h2></li>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Lamb_at_the_bat_2017_in_stlouis.jpg/250px-Lamb_at_the_bat_2017_in_stlouis.jpg" height="400px">
+    <li><h2>Dante Exum</h2></li>
+    <img src="https://www.mavs.com/wp-content/uploads/2023/12/161A4404.jpg" height="400px">
+    <li><h2>Austin Simmons</h2></li>
+    <img src="https://s.yimg.com/ny/api/res/1.2/i1h5U_8gTacwm1Scgy22cA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTk2MDtjZj13ZWJw/https://media.zenfs.com/en/palm-beach-daily-news/f2d1bd92a9e3e71d5f329ea6abcd94e2" height="400px">
+</ul>
+<h2 style="color:white; text-align:center; margin-top:40px;">Their Stats</h2>
+<table class="athlete-table">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Sport</th>
+      <th>Achievements</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Jake Lamb</td>
+      <td>Baseball</td>
+      <td>2017 All-Star</td>
+    </tr>
+    <tr>
+      <td>Dante Exum</td>
+      <td>Basketball</td>
+      <td>Played in the NBA (Not many other highlights)</td>
+    </tr>
+    <tr>
+      <td>Austin Simmons</td>
+      <td>Football</td>
+      <td>Youngest QB Commit in College Football</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
